@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26345c" stroke-width="1"/></pattern><linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16a69b"/><stop offset="1" stop-color="#075e68"/></linearGradient></defs>
+<rect width="1200" height="420" fill="#10112c"/><rect width="1200" height="420" fill="url(#grid)"/>
+<circle cx="1010" cy="90" r="70" fill="#472c78" opacity=".5"/><path d="M940 90h140m-70-70v140" stroke="#7350a7" stroke-width="6" opacity=".45"/>
+<text x="64" y="68" fill="#39c4b7" font-family="monospace" font-size="22" letter-spacing="7">ADNAN TAHER  /  adnan911</text>
+<text x="60" y="190" fill="#ff873e" font-family="monospace" font-size="100" font-weight="900" letter-spacing="-5">BUILDING</text>
+<text x="60" y="290" fill="#37c3b6" font-family="monospace" font-size="100" font-weight="900" letter-spacing="-5">ONCHAIN</text>
+<text x="68" y="345" fill="#e9d8a6" font-family="monospace" font-size="23" letter-spacing="2">PRODUCTS · MINI-APPS · GAMES · PAYMENT TOOLS</text>
+<g transform="translate(780 160)">
+<rect x="10" y="0" width="310" height="190" rx="10" fill="#b7a37b" stroke="#f1d9a5" stroke-width="5"/>
+<rect x="28" y="18" width="274" height="150" rx="4" fill="#171a38" stroke="#574d46" stroke-width="8"/>
+<rect x="42" y="32" width="246" height="122" fill="url(#screen)"/>
+<text x="60" y="70" fill="#e9d8a6" font-family="monospace" font-size="18">root@adnan:~$</text>
+<text x="60" y="100" fill="#fff0b8" font-family="monospace" font-size="16">ship(); build(); repeat_</text>
+<rect x="130" y="190" width="80" height="22" fill="#b7a37b"/><rect x="55" y="212" width="230" height="25" rx="4" fill="#77664e"/>
+<rect x="0" y="238" width="330" height="30" rx="5" fill="#b7a37b" stroke="#f1d9a5" stroke-width="3"/>
+<g fill="#2b2a39"><rect x="22" y="245" width="20" height="7"/><rect x="52" y="245" width="20" height="7"/><rect x="82" y="245" width="20" height="7"/><rect x="112" y="245" width="20" height="7"/><rect x="142" y="245" width="20" height="7"/><rect x="172" y="245" width="20" height="7"/><rect x="202" y="245" width="20" height="7"/><rect x="232" y="245" width="20" height="7"/><rect x="262" y="245" width="20" height="7"/></g>
+</g>
+<g fill="#ff873e"><rect x="700" y="70" width="12" height="12"/><rect x="730" y="100" width="8" height="8"/><rect x="1120" y="300" width="10" height="10"/></g>
+<text x="65" y="395" fill="#8f86c5" font-family="monospace" font-size="15" letter-spacing="3">RETRO SOUL. MODERN BUILDS.</text>
+</svg>
