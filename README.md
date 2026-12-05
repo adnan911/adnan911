@@ -41,6 +41,11 @@ I like turning rough ideas into working prototypes, connecting useful blockchain
 ## ┌─ SELECTED PROJECTS ─────────────────────────────────────────────┐
 
 <div align="center">
+  <img src="assets/project-arcade.svg" alt="Retro pixel-art project arcade featuring Druto, Oream, OrdenFi, PixelMint and Hanokswap" width="100%" />
+</div>
+
+
+<div align="center">
   <table>
     <tr>
       <td width="50%" valign="top">
