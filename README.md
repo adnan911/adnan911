@@ -38,6 +38,12 @@ I like turning rough ideas into working prototypes, connecting useful blockchain
 | **Build workflow** | GitHub · Cursor · Vercel · rapid prototyping |
 | **Mode** | Build → test → learn → improve |
 
+## ┌─ GITHUB ARCADE DASHBOARD ───────────────────────────────────────┐
+
+<div align="center">
+  <img src="assets/github-arcade.svg" alt="Retro pixel-art dashboard for pinned projects, contribution heatmap, year selector and activity timeline" width="100%" />
+</div>
+
 ## ┌─ SELECTED PROJECTS ─────────────────────────────────────────────┐
 
 <div align="center">
